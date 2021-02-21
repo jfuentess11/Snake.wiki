@@ -1,6 +1,6 @@
 ### SNAKE 2.0
 
-![Icono](https://github.com/jfuentess11/Snake/blob/master/Imagenes/wiki/snake.png?raw=true)
+![Icono](https://github.com/jfuentess11/Snake/blob/master/Imagenes/icon.png)
 
 ## Menú
 * [Inicio](https://github.com/jfuentess11/Snake/wiki)
